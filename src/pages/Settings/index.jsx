@@ -1,6 +1,6 @@
 import React from "react";
 import HeaderSettings from "components/HeaderSettings";
-import PriceConfig from "components/PriceConfig";
+import PriceData from "components/PriceData";
 import {
   getSettings,
   updateSettings,
@@ -39,7 +39,7 @@ const Settings = () => {
   return (
     <div className="space-y-6">
       <HeaderSettings />
-      <PriceConfig
+      <PriceData
         listSettings={listSettings}
         setListSettings={setListSettings}
         handleUpdateSettings={handleUpdateSettings}
